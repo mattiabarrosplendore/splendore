@@ -93,8 +93,8 @@ a.item { color: inherit; text-decoration: none; }
   .list-col { padding: 32px 20px 32px; border-right: none; }
   .detail-col { opacity: 1 !important; }
   .detail-col:not(.on) { display: none; }
-  .detail-col.on { position: fixed; inset: 0; z-index: 200; overflow-y: auto; background: #fff; padding: 56px 20px 56px; }
-  .back-btn { display: flex; align-items: center; position: fixed; top: 0; left: 0; right: 0; height: 48px; background: #fff; border: none; border-bottom: 1px solid #f0f0f0; padding: 0 20px; font-size: 11px; letter-spacing: .05em; color: #999; cursor: pointer; z-index: 201; text-align: left; font-family: inherit; }
+  .detail-col.mobile-open { position: fixed; inset: 0; z-index: 200; overflow-y: auto; background: #fff; padding: 56px 20px 56px; }
+  .detail-col.mobile-open .back-btn { display: flex; align-items: center; position: fixed; top: 0; left: 0; right: 0; height: 48px; background: #fff; border: none; border-bottom: 1px solid #f0f0f0; padding: 0 20px; font-size: 11px; letter-spacing: .05em; color: #999; cursor: pointer; z-index: 201; text-align: left; font-family: inherit; }
   .page-simple.active { padding: 36px 20px 56px; }
 
 }
@@ -405,6 +405,7 @@ function wire(pageId, detailId) {
       document.querySelectorAll('#' + pageId + ' .item').forEach(i => i.classList.remove('active'));
       item.classList.add('active');
       detail.classList.remove('on');
+      detail.classList.remove('mobile-open');
       setTimeout(() => {
         const t = item.dataset.title || '';
         const m = item.dataset.meta || '';
@@ -420,9 +421,10 @@ function wire(pageId, detailId) {
         const _bb = document.createElement('button');
         _bb.className = 'back-btn';
         _bb.textContent = '← back';
-        _bb.onclick = e => { e.stopPropagation(); detail.classList.remove('on'); document.querySelectorAll('#' + pageId + ' .item').forEach(i => i.classList.remove('active')); };
+        _bb.onclick = e => { e.stopPropagation(); detail.classList.remove('on'); detail.classList.remove('mobile-open'); document.querySelectorAll('#' + pageId + ' .item').forEach(i => i.classList.remove('active')); };
         detail.prepend(_bb);
         detail.classList.add('on');
+        detail.classList.add('mobile-open');
         detail.scrollTop = 0;
       }, 120);
     });
