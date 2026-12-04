@@ -41,9 +41,9 @@ header {
 nav { display: flex; gap: 18px; align-items: baseline; flex-wrap: wrap; }
 nav a { font-size: 11px; letter-spacing: .06em; color: #bbb; text-decoration: none; transition: color .15s; white-space: nowrap; }
 nav a:hover { color: #666; }
-nav a.active { color: #111; }
+nav a.active { color: #111; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .page { display: none; }
-.page.active { display: grid; grid-template-columns: 280px 1fr; min-height: calc(100vh - 73px); }
+.page.active { display: grid; grid-template-columns: 304px 1fr; min-height: calc(100vh - 73px); }
 .page-simple { display: none; }
 .page-simple.active {
   display: block;
@@ -52,39 +52,39 @@ nav a.active { color: #111; }
   min-height: calc(100vh - 73px);
 }
 .list-col { padding: 52px 44px 80px; border-right: 1px solid #f0f0f0; overflow-y: auto; }
-.list-label { font-size: 9px; letter-spacing: .2em; text-transform: uppercase; color: #d0d0d0; margin: 32px 0 14px; }
+.list-label { font-size: 10px; letter-spacing: 0; color: #d0d0d0; margin: 32px 0 12px; }
 .list-label:first-child { margin-top: 0; }
-.item { display: grid; grid-template-columns: 36px 1fr; gap: 0 10px; padding: 3px 0; cursor: pointer; transition: opacity .15s; }
+.item { display: grid; grid-template-columns: 36px 1fr; gap: 0 10px; padding: 4px 0; cursor: pointer; transition: opacity .15s; }
 a.item { color: inherit; text-decoration: none; }
-.item:hover { opacity: .6; }
+.item:hover { opacity: .72; }
 .item.active { opacity: 1; }
 .item.active .item-title { color: #000; }
-.item-year { font-size: 11px; color: #aaa; font-variant-numeric: tabular-nums; padding-top: 2px; line-height: 1; flex-shrink: 0; }
+.item-year { font-size: 11px; color: #c8c8c8; font-variant-numeric: tabular-nums; padding-top: 2px; line-height: 1; flex-shrink: 0; }
 .item-title { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 15px; color: #111; line-height: 1.2; transition: color .15s; }
 .item-venue { font-size: 10px; color: #999; margin-top: 2px; letter-spacing: .02em; }
-.detail-col { padding: 52px 60px; opacity: 0; transition: opacity .35s ease; }
+.detail-col { padding: 52px 60px; opacity: 0; transition: opacity .35s ease; overflow: hidden; }
 .detail-col.on { opacity: 1; }
-.d-title { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-weight: 400; font-size: 24px; color: #111; line-height: 1.2; margin-bottom: 18px; max-width: 500px; }
-.d-meta { font-size: 11px; color: #bbb; letter-spacing: .07em; margin-bottom: 24px; }
+.d-title { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-weight: 400; font-size: 30px; color: #111; line-height: 1.15; margin-bottom: 20px; max-width: 540px; }
+.d-meta { font-size: 11px; color: #bbb; letter-spacing: .02em; margin-bottom: 24px; }
 .d-desc { font-size: 13px; line-height: 1.6; color: #555; max-width: 420px; }
-.d-link { display: inline-block; margin-top: 32px; font-size: 11px; color: #bbb; text-decoration: none; letter-spacing: .06em; border-bottom: 1px solid #e8e8e8; padding-bottom: 2px; transition: color .15s, border-color .15s; }
+.d-link { display: inline-block; margin-top: 32px; font-size: 11px; color: #aaa; text-decoration: none; letter-spacing: .02em; border-bottom: 1px solid #e0e0e0; padding-bottom: 2px; transition: color .15s, border-color .15s; }
 .d-link:hover { color: #111; border-color: #111; }
-.d-img { width: 100%; display: block; margin-bottom: 24px; }
+.d-img { width: calc(100% + 120px); margin-left: -60px; display: block; margin-bottom: 32px; }
 .link-list { display: flex; flex-direction: column; gap: 0; }
-.link-row { display: flex; align-items: baseline; gap: 16px; padding: 3px 0; }
+.link-row { display: flex; align-items: baseline; gap: 16px; padding: 4px 0; }
 .link-row a, .link-row .lr-name { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 15px; color: #111; text-decoration: none; transition: color .15s; line-height: 1.2; }
 .link-row a:hover { color: #666; }
 .link-loc { font-size: 10px; color: #bbb; letter-spacing: .02em; white-space: nowrap; }
 .link-year { font-size: 10px; color: #bbb; letter-spacing: .02em; white-space: nowrap; }
 .contact-rows { margin-top: 0; display: flex; flex-direction: column; gap: 24px; max-width: 400px; }
-.c-label { font-size: 9px; letter-spacing: .2em; text-transform: uppercase; color: #ccc; margin-bottom: 6px; }
+.c-label { font-size: 11px; letter-spacing: .01em; color: #bbb; margin-bottom: 8px; }
 .c-val { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 17px; color: #333; }
 .c-val a { color: inherit; text-decoration: none; border-bottom: 1px solid #eee; padding-bottom: 1px; transition: color .15s, border-color .15s; }
 .c-val a:hover { color: #000; border-color: #000; }
 /* ── Intro ── */
-.intro-photo { width: 300px; aspect-ratio: 2/3; overflow: hidden; margin-bottom: 18px; }
+.intro-photo { width: calc(100% + 120px); margin-left: -60px; aspect-ratio: 3/2; overflow: hidden; margin-bottom: 32px; }
 .intro-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.intro-bio { font-size: 11px; color: #999; line-height: 1.6; letter-spacing: .03em; }
+.intro-bio { font-size: 13px; color: #888; line-height: 1.6; letter-spacing: .01em; }
 .back-btn { display: none; }
 @media (max-width: 700px) {
   header { flex-direction: column; gap: 14px; padding: 24px max(20px, env(safe-area-inset-left, 0px)); }
@@ -96,7 +96,8 @@ a.item { color: inherit; text-decoration: none; }
   .detail-col.mobile-open { position: fixed; inset: 0; z-index: 200; overflow-y: auto; background: #fff; padding: 56px 20px 56px; }
   .detail-col.mobile-open .back-btn { display: flex; align-items: center; position: fixed; top: 0; left: 0; right: 0; height: 48px; background: #fff; border: none; border-bottom: 1px solid #f0f0f0; padding: 0 20px; font-size: 11px; letter-spacing: .05em; color: #999; cursor: pointer; z-index: 201; text-align: left; font-family: inherit; }
   .page-simple.active { padding: 36px 20px 56px; }
-
+  .d-img { width: calc(100% + 40px); margin-left: -20px; }
+  .intro-photo { width: calc(100% + 40px); margin-left: -20px; aspect-ratio: 3/2; }
 }
 </style>
 </head>
