@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Mattia Barro Splendore</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Mattia Barro Splendore. Working across sound &amp; journalism.">
+<meta property="og:title" content="Mattia Barro Splendore">
+<meta property="og:description" content="Working across sound &amp; journalism.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mattiabarrosplendore.com/">
+<meta property="og:image" content="https://mattiabarrosplendore.com/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&display=swap"><style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--m:16px;--g:16px;--bg:#fff;--ink:#000;--gray:#a3a8b2;--meta:#14213d;--rule:#e5e5e5;--acc:#fca311;--hr:#14213d}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:'Inter Tight',system-ui,sans-serif;font-weight:400;font-size:13px;line-height:1.18;letter-spacing:-.01em;-webkit-font-smoothing:antialiased;padding:0 var(--m) 0}
+a{color:inherit;text-decoration:none}
+.grid{display:grid;grid-template-columns:repeat(8,1fr);column-gap:var(--g)}
+/* header */
+header{padding-top:16px;background:var(--bg)}
+.hrow{border-top:1px solid var(--rule);display:flex;justify-content:space-between;align-items:baseline}
+.hrow .big,.hrow a.big{font-size:clamp(22px,2.6vw,38px);font-weight:500;letter-spacing:-.035em;line-height:1.02;padding:2px 0 1px}
+nav.grid{display:flex;justify-content:space-between;flex-wrap:wrap;column-gap:24px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+nav a{font-size:clamp(22px,2.6vw,38px);font-weight:500;letter-spacing:-.035em;line-height:1.02;color:var(--gray);padding:2px 0 1px;white-space:nowrap;transition:color .15s}
+nav a:hover{color:var(--ink)}
+nav a.active{color:var(--acc)}
+/* pages */
+.page,.page-simple{display:none}
+.page.active,.page-simple.active{display:block}
+.hero{font-weight:400;letter-spacing:-.055em;line-height:.8;white-space:nowrap;padding:.06em 0 .14em;overflow:hidden}.hero span{display:inline-block}
+.hero-rule{height:6px;background:var(--hr);margin:6px 0 0}
+.colhead{font-size:12px;padding:10px 0 18px;border-bottom:1px solid var(--rule)}
+/* rows */
+.item{display:grid;grid-template-columns:repeat(8,1fr);column-gap:var(--g);border-bottom:1px solid var(--rule);padding:6px 0 8px;cursor:pointer;color:inherit}
+.item .meta{grid-column:1/3;font-size:12px;line-height:1.2;padding-top:4px}
+.item .meta .y{display:block}
+.item .meta .v{display:block;color:var(--meta)}
+.item .t{grid-column:3/9;font-size:clamp(28px,4.4vw,64px);font-weight:500;letter-spacing:-.045em;line-height:.98;transition:color .15s}
+.item:hover .t{color:var(--acc)}
+.item.open .t{color:var(--acc)}
+.drawer{grid-column:1/9;display:none;padding:22px 0 14px}
+.item.open .drawer{display:grid;grid-template-columns:repeat(8,1fr);column-gap:var(--g);row-gap:0}
+.drawer .w{font-size:clamp(14px,1.15vw,17px);font-weight:500;letter-spacing:-.022em;line-height:1.06;text-align:left}
+.drawer .w0{grid-column:1/6}.drawer .w1{grid-column:2/7}.drawer .w2{grid-column:3/8}.drawer .w3{grid-column:4/9}
+.drawer .cr{grid-column:1/3;font-size:12px;line-height:1.2;color:var(--meta);white-space:pre-line;padding-top:18px}
+.drawer .lk{grid-column:3/9;padding-top:18px;font-size:clamp(14px,1.15vw,17px);font-weight:500;letter-spacing:-.022em;color:var(--acc)}
+.drawer .lk:hover{text-decoration:underline}
+.drawer .im{grid-column:3/9;margin-top:22px}
+.drawer .im img{width:100%;display:block}
+.drawer .trk{grid-column:3/9;padding-top:18px;color:var(--meta);font-size:clamp(14px,1.15vw,17px);font-weight:500;letter-spacing:-.022em;line-height:1.06;white-space:pre-line}
+.grain{position:relative}.grain::after{content:'';position:absolute;inset:0;pointer-events:none;opacity:.22;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.vert{position:fixed;color:var(--ink);right:4px;top:50%;transform:translateY(-50%) rotate(180deg);writing-mode:vertical-rl;font-size:11px;letter-spacing:.02em;color:#000;z-index:20;pointer-events:none}
+.vert b{font-weight:400;color:var(--acc)}
+.hero sup{font-size:.09em;letter-spacing:0;vertical-align:top;position:relative;top:.55em;margin-left:.04em;color:var(--acc);font-weight:500}
+@media (max-width:760px){.vert{display:none}}
+
+nav a i{display:none;font-style:normal}
+.side{display:none}
+@media (min-width:1001px){
+  header{position:fixed;top:0;left:var(--m);width:calc(25vw - var(--m) - var(--g));height:100vh;display:flex;flex-direction:column;padding:16px 0;z-index:10}
+  .hrow{display:contents}
+  .hrow a.big[data-p=art]{order:0;border-top:1px solid var(--rule);font-size:clamp(20px,1.9vw,30px);padding:2px 0 28px}
+  nav.grid{order:1;flex-direction:column;flex-wrap:nowrap;border:0}
+  nav a{font-size:clamp(20px,1.9vw,30px);border-top:1px solid var(--rule);padding:3px 0 4px;display:flex;align-items:baseline}
+  nav a:last-child{border-bottom:1px solid var(--rule)}
+  nav a i{display:inline-block;width:2.4em;font-size:11px;letter-spacing:0;font-weight:400;color:var(--meta)}
+  nav a.active i{color:var(--acc)}
+  .side{order:2;display:block;margin-top:auto;font-size:12px;line-height:1.25;color:var(--meta);padding-bottom:10px}
+  .hrow a.big[data-p=contact]{order:3;border-top:1px solid var(--rule);font-size:clamp(20px,1.9vw,30px)}
+  .hrow a.big[data-p=contact].active{color:var(--acc)}
+  section.page,footer{margin-left:calc(25vw - var(--m))}
+  section.page{padding-top:16px}
+  .vert{display:none}
+  #page-art .intro{display:none}
+  .item .t{font-size:clamp(26px,3.5vw,56px)}
+}
+/* simple lists */
+.row{display:grid;grid-template-columns:repeat(8,1fr);column-gap:var(--g);border-bottom:1px solid var(--rule);padding:6px 0 8px;align-items:baseline}
+.row .k{grid-column:1/3;font-size:12px;color:var(--meta)}
+.row .n{grid-column:3/8;font-size:clamp(24px,3.2vw,46px);font-weight:500;letter-spacing:-.04em;line-height:1}
+.row .r{grid-column:8/9;font-size:12px;text-align:right}
+.row a.n:hover{color:var(--acc)}
+.intro{display:grid;grid-template-columns:repeat(8,1fr);column-gap:var(--g);padding:10px 0 0}
+.intro .bio{grid-column:1/4;font-size:clamp(20px,2vw,28px);font-weight:500;letter-spacing:-.035em;line-height:1.02}
+.intro .ph{grid-column:5/9}
+.intro .ph img{width:100%;display:block}
+footer{border-top:1px solid var(--rule);margin-top:64px;padding:2px 0 16px;display:flex;justify-content:space-between}
+footer span{font-size:clamp(18px,2vw,28px);font-weight:500;letter-spacing:-.035em}
+footer span.g{color:var(--gray)}
+@media (max-width:760px){
+  :root{--m:12px;--g:10px}
+  nav.grid{display:grid;grid-template-columns:repeat(2,1fr)}
+  nav a,.hrow .big{font-size:26px}
+  .item .meta{grid-column:1/9;display:flex;padding:0 0 4px}.item .meta .y:not(:empty){margin-right:10px}
+  .item .t{grid-column:1/9;font-size:30px}
+  .drawer .w0,.drawer .w1,.drawer .w2,.drawer .w3,.drawer .cr,.drawer .lk,.drawer .im,.drawer .trk{grid-column:1/9}
+  .drawer .w{font-size:16px}
+  .row .k{grid-column:1/9}.row .n{grid-column:1/7;font-size:26px}.row .r{grid-column:7/9}
+  .intro .bio{grid-column:1/9;margin-bottom:16px}.intro .ph{grid-column:1/9}
+  footer span{font-size:18px}
+}
+</style>
+</head>
+<body>
+<header><div class="hrow"><a class="big" href="#art" data-p="art">Mattia Barro Splendore</a><a class="big" href="#contact" data-p="contact">Contact</a></div><nav class="grid"><a href="#art" data-p="art"><i>01</i>art &amp; performance</a><a href="#discography" data-p="discography"><i>02</i>discography</a><a href="#residencies" data-p="residencies"><i>03</i>residencies</a><a href="#radio" data-p="radio"><i>04</i>radio</a><a href="#newsletter" data-p="newsletter"><i>05</i>newsletter</a><a href="#writing" data-p="writing"><i>06</i>writing</a><a href="#brands" data-p="brands"><i>07</i>brands</a></nav><div class="side">Working across sound &amp; journalism.<br>Milan, IT</div></header>
+<section class="page" id="page-art"><div class="hero" data-fit><span>Works<sup>15</sup></span></div><div class="hero-rule"></div>
+<div class="intro"><div class="bio">Working across sound &amp; journalism.</div></div><div class="grid colhead"><span style="grid-column:1/3">Year, venue</span><span style="grid-column:3/9">Work</span></div><div class="item"><div class="meta"><span class="y">2026</span><span class="v">Fasten Seat Belt, Milan</span></div><div class="t">Child Voices in the Park</div><div class="drawer"><div class="w w0">An analogue cinema that becomes almost a neighbourhood theatre, where voices tell us everything that is abstract, and true. An immersive encounter between handmade film, spatial sound and paper architecture: a project exploring sound as a collective narrative in public space.</div><div class="cr">Concept by Alice Visentin, Mattia Barro Splendore, Magda Antoniazzi. Sound by Mattia Barro Splendore. Commission for Fasten Seat Belt. Curated by Aptitudeforhearts.</div><div class="im grain"><img loading="lazy" src="img/child-voices-in-the-park.jpg" alt="Child Voices in the Park"></div></div></div>
+<div class="item"><div class="meta"><span class="y">2026</span><span class="v">Museo Novecento, Florence</span></div><div class="t">Six Voices Mean That We Are Harmony</div><div class="drawer"><div class="w w0">Stimmung is the work Karlheinz Stockhausen composed in 1968 for six voices, built entirely on a single ninth chord in just intonation, born from the harmonics of a low B flat that is never heard. Six rooms of the museum each hold a different note of that same chord, at low volume and each with its own tempo, as if breathing. The harmony is completed in listening: the visitor composes the chord by moving through the rooms. The notes are produced by vibration on thin aluminium plates: each plate, through its material and size, returns its note with a different timbre.</div><div class="cr">Sound installation in six rooms: six aluminium plates, exciters, amplification. Concept by Mattia Barro Splendore. Commission for Museo Novecento, Florence, IT. Curated by Sergio Risaliti.</div><div class="im grain"><img loading="lazy" src="img/six-voices.jpg" alt="Six Voices Mean That We Are Harmony"></div></div></div>
+<div class="item"><div class="meta"><span class="y">2026</span><span class="v">Museo Novecento, Florence</span></div><div class="t">Casina sola</div><div class="drawer"><div class="w w0">A lyric ballad from the Canavese, collected in 1972 by Amerigo Vigliermo from the voice of Guido Camosso, tells of a woman alone who entrusts the wind with a message of love for the man waiting for her in another valley. Two archival recordings of the same song, with a female and a male solo voice, occupy the cloister and the loggias without ever coinciding: the woman's voice rises from the ground, the man's descends from the loggias. The recordings are not processed: the composition coincides with their transport into space, and the garden becomes an acoustic device.</div><div class="cr">Archival recordings from the Coro Bajolese and the Centro Etnologico Canavesano. Concept by Mattia Barro Splendore. Commission for Museo Novecento, Florence, IT.</div><div class="im grain"><img loading="lazy" src="img/casina-sola.jpg" alt="Casina sola"></div></div></div>
+<div class="item"><div class="meta"><span class="y">2026</span><span class="v">Museo Novecento, Florence</span></div><div class="t">Stimmung</div><div class="drawer"><div class="w w0">Presented at the opening of the STIMMUNG exhibition, the performance is made with six young singers from the Accademia del Maggio Musicale Fiorentino and is a personal reinterpretation of Stockhausen's 1968 work. Six voices, six notes: for the entire duration each singer holds a single note, working its variations through changes of vowel, duration and vocal intensity. An exercise in listening and in the search for harmonics, in which every minimal change generates new resonances. The harmony reached is in dialogue with the six installations of Six Voices Mean That We Are Harmony in the museum.</div><div class="cr">Concept by Mattia Barro Splendore. Commission for Museo Novecento, Florence, IT. Curated by Sergio Risaliti. Premiered on 6 November 2026.</div><div class="im grain"><img loading="lazy" src="img/stimmung.jpg" alt="Stimmung"></div></div></div>
+<div class="item"><div class="meta"><span class="y">2026</span><span class="v">Wildcare, Florence</span></div><div class="t">In silenzio cantiamo</div><div class="drawer"><div class="w w0">A sound installation devoted to deep listening, by Fonosfera APS – Mattia Barro Splendore and Erica Fialà.</div><div class="w w1">&lt;em&gt;You don't need to sing to join a choir: you can also tune in silently, within yourself.&lt;/em&gt;</div><div class="w w2">Choral singing seeps into the space of the art workshop. Through listening with eyes open and closed, a choir emerges in constant transformation, made of presences, distances and different rhythms.</div><div class="im grain"><img loading="lazy" src="img/in-silenzio-cantiamo.jpg" alt="In silenzio cantiamo"></div></div></div>
+<div class="item"><div class="meta"><span class="y">2026</span><span class="v"></span></div><div class="t">La maison dans la vallée</div><div class="drawer"><div class="w w0">A generative ambient composition derived from the weather data of a specific place, the La Moissie art residency in Belvès, France. The piece plays continuously online: its sound follows the hours of the day, its images the light and weather of the place.</div><div class="cr">Concept by Mattia Barro Splendore. Created during a residency at La Moissie, Belvès, FR.</div><a class="lk" href="https://lamaison.mattiabarrosplendore.com/" target="_blank" rel="noopener">lamaison.mattiabarrosplendore.com ↗</a><div class="im grain"><img loading="lazy" src="img/la-maison-dans-la-vallee.jpg" alt="La maison dans la vallée"></div></div></div>
+<div class="item"><div class="meta"><span class="y">2026</span><span class="v"></span></div><div class="t">Atlante del rap italiano</div><div class="drawer"><div class="w w0">An interactive digital archive of Italian rap by city, 1988–2006.</div><a class="lk" href="https://atlantedelrapitaliano.mattiabarrosplendore.com/" target="_blank" rel="noopener">atlantedelrapitaliano.mattiabarrosplendore.com ↗</a><div class="im grain"><img loading="lazy" src="img/atlante-del-rap-italiano.jpg" alt="Atlante del rap italiano"></div></div></div>
+<div class="item"><div class="meta"><span class="y">2025</span><span class="v">Galleria Giò Marconi, Milan</span></div><div class="t">I Know Your Voice, But It&apos;s Hard to Find in the Crowd</div><div class="drawer"><div class="w w0">“I Know Your Voice, but It’s Hard to Find in the Crowd” is a concept album centered on the use of the voice. What shape does the voice take when conveying an emotion? The compositions in this work are made up almost exclusively of voices: an extensive spectrum of voices that sing, speak, whisper, pass through Auto-Tune, or emerge from WhatsApp messages, VSTs, analog and digital keyboards from the ’80s and ’90s, field recordings, and samples from films, television, and YouTube.</div><div class="w w1">An emotional exploration of the role of the voice, the only instrument generated within our own bodies. The result is a study of the intimate relationship between the voice and the body, the voice and the self, the voice and the people around us. A journey that moves from the materiality of the body to divination, passing through inner, aesthetic, and amorous exploration.</div><div class="w w2">The titles of the compositions are inspired by the work of Dutch artist Bas Jan Ader.</div><div class="w w3">When voices multiply in space and lose their identity, how do we find the one that guides us beyond oblivion? A DJ console, a microphone, an effect. Presented with the release of the album of the same name (Silentes, 2025).</div><div class="cr">Concept by Mattia Barro Splendore. Set design by Alice Visentin. Commission for Giò Marconi Gallery, Milan, IT.</div><div class="im grain"><img loading="lazy" src="img/i-know-your-voice.jpg" alt="I Know Your Voice, But It&apos;s Hard to Find in the Crowd"></div></div></div>
+<div class="item"><div class="meta"><span class="y">2025</span><span class="v">PEEP Project, Philadelphia</span></div><div class="t">Karaoke</div><div class="drawer"><div class="w w0">Sound installation by Alice Visentin and Mattia Barro Splendore. A cathode ray TV with a paper wig, a video, a pair of headphones.</div><div class="im grain"><img loading="lazy" src="img/karaoke.jpg" alt="Karaoke"></div></div></div>
+<div class="item"><div class="meta"><span class="y">2025</span><span class="v">Pinacoteca Agnelli, Turin</span></div><div class="t">Untitled (Dancing Canovas)</div><div class="drawer"><div class="w w0">Sound design for Piotr Uklański's walkable LED dance floor, where plaster casts of Antonio Canova's sculptures stand among the visitors. The music announces the work before it is seen, spreading through the Scrigno and inviting the public to walk and dance alongside the casts.</div><div class="cr">Walkable LED floor, raised floor structure with sound and plaster casts. Part of Faux Amis, Beyond the Collection, Pinacoteca Agnelli, Turin, IT, 30 October 2025 – 5 April 2026.</div><div class="im grain"><img loading="lazy" src="img/dancing-canovas.jpg" alt="Untitled (Dancing Canovas)"></div></div></div>
+<div class="item"><div class="meta"><span class="y">2024</span><span class="v">Kunsthalle Winterthur, Switzerland</span></div><div class="t">Material for a Thousand Stories</div><div class="drawer"><div class="w w0">Sound design for Alice Visentin's performance at Kunsthalle Winterthur, which brings images and sounds together in what the artist calls 'analogue cinema'.</div><div class="cr">Concept by Alice Visentin. Sound design by Mattia Barro Splendore. Presented within In the Voices of Others, curated by Marta Federici. Kunsthalle Winterthur, Switzerland, 16 October 2024.</div><div class="im grain"><img loading="lazy" src="img/material-for-a-thousand-stories.jpg" alt="Material for a Thousand Stories"></div></div></div>
+<div class="item"><div class="meta"><span class="y">2023</span><span class="v">Spazio Franco, Palermo</span></div><div class="t">Latte</div><div class="drawer"><div class="w w0">A duet: a study of the voice and of how it takes part in building relationships. Music, choreography and lyrics converge in an exploration of intimacy, body and language.</div><div class="cr">Concept by Mattia Barro Splendore and Erica Meucci. Music by Mattia Barro Splendore. Choreography by Erica Meucci and Mattia Barro Splendore. Lyrics by Rosa Splendore, Mattia Barro Splendore and Vanessa Goodman. Premiered at Festival Mercurio, Spazio Franco, Palermo, IT.</div><div class="im grain"><img loading="lazy" src="img/latte.jpg" alt="Latte"></div></div></div>
+<div class="item"><div class="meta"><span class="y">2022</span><span class="v">Teatro Filodrammatici, Milan</span></div><div class="t">Musica che non esiste</div><div class="drawer"><div class="w w0">A live performance that answers one question: what happens when you play music that does not exist and never will? Sound as pure hypothesis, in a performance that questions the boundary between composition and silence.</div><div class="cr">Concept by Mattia Barro Splendore. With Buio, Ethan, Missey, Plastica. Commission for MI AMI Festival. Teatro dei Filodrammatici, Milan, IT.</div><div class="im grain"><img loading="lazy" src="img/musica-che-non-esiste.jpg" alt="Musica che non esiste"></div></div></div>
+<div class="item"><div class="meta"><span class="y">2022</span><span class="v">Teatro Filodrammatici, Milan</span></div><div class="t">La notte, esistono</div><div class="drawer"><div class="w w0">Our dreams, our parallel lives. They exist only in the night of our thoughts, and we can only be their distracted narrators.</div><div class="cr">Concept by Mattia Barro Splendore. Sound and digital installation. Commission for MI AMI Festival. Teatro dei Filodrammatici, Milan, IT.</div><a class="lk" href="https://lanotteesistono.mattiabarrosplendore.com/" target="_blank" rel="noopener">lanotteesistono.mattiabarrosplendore.com ↗</a><div class="im grain"><img loading="lazy" src="img/la-notte-esistono.jpg" alt="La notte, esistono"></div></div></div>
+<div class="item"><div class="meta"><span class="y">2021</span><span class="v">Primavera Sound, Barcelona</span></div><div class="t">OMG (9871)</div><div class="drawer"><div class="w w0">The alien exploration of an alienated artist. Commissioned by Primavera Sound 2021, the performance brings the live format into a bodiless digital space, questioning presence and identity.</div><div class="cr">Concept by Mattia Barro Splendore and Francesco Tani. Directed by Alice Bulloni and Gianmarco Onofri. Commission for Primavera Sound 2021, Barcelona, ES.</div><div class="im grain"><img loading="lazy" src="img/omg-9871.jpg" alt="OMG (9871)"></div></div></div>
+</section>
+<section class="page" id="page-discography"><div class="hero" data-fit><span>Discography<sup>4</sup></span></div><div class="hero-rule"></div>
+<div class="grid colhead"><span style="grid-column:1/3">Year, artist, label</span><span style="grid-column:3/9">Release</span></div><div class="item"><div class="meta"><span class="y">2025</span><span class="v">Splendore, Silentes (IT)</span></div><div class="t">I Know Your Voice, But It&apos;s Hard to Find in the Crowd</div><div class="drawer"><div class="cr">Produced by Mattia Barro Splendore. Mastered by Giuseppe Verticchio. Artwork by Alice Visentin. Layout by Deison. CD, 200 copies, Silentes SPS2597.</div><div class="trk">1. Primary Time (2:50)
+2. I'm Too Sad To Tell You (2:25)
+3. Please Don't Leave Me (4:17)
+4. Thoughts Unsaid Then Forgotten (5:00)
+5. Farawell To Faraway Lover (4:10)
+6. What Makes You So Pure Almost Holy? And More (4:09)
+7. In Search Of The Miraculous (5:59)</div><a class="lk" href="https://silentes.bandcamp.com/album/i-know-your-voice-but-it-s-hard-to-find-in-the-crowd" target="_blank" rel="noopener">LISTEN</a><div class="im grain"><img loading="lazy" src="https://f4.bcbits.com/img/a3046341873_10.jpg" alt="I Know Your Voice, But It&apos;s Hard to Find in the Crowd"></div></div></div>
+<div class="item"><div class="meta"><span class="y">2025</span><span class="v">Jelly Kid Forever, Santa Sede (AR)</span></div><div class="t">Pray Anything EP</div><div class="drawer"><div class="w w0">Jelly Kid Forever is the project of Splendore and Futura Cimice. Their first EP starts from a question: can sadness seep into the erotic pulse of the club?</div><div class="w w1">A journey of contrasts: getting lost to find yourself. Dense textures embrace hypnotic rhythms; harmonic flashes light up the dance floor with a rough melancholy. Contemplation and desire merge in a ritual of faith.</div><div class="w w2">The journey expands with remixes: Isablu and Overkissed take Tonsil Trouble into the sweat of faster bpm; Erótica Castro and César Ch. search for the untamed, weaving minimal techno and broken percussion that leave the tension open, like an echo that never ends.</div><div class="cr">Produced by Jelly Kid Forever (Mattia Barro Splendore and Lucia Terenzi). Mastered by Beta Canseco. Cover art by JM Croce and María Svaton.</div><div class="trk">1. Free Churro
+2. Tonsil Trouble
+3. Am I Gay?
+4. Angel Infiltration
+5. Free Churro (Erótica Castro remix)
+6. Tonsil Trouble (Overkissed remix)
+7. Am I Gay? (Isablu remix)
+8. Angel Infiltration (César Ch. remix)</div><a class="lk" href="https://santasedelabel.bandcamp.com/album/pray-anything-ssd-025" target="_blank" rel="noopener">LISTEN</a><div class="im grain"><img loading="lazy" src="https://f4.bcbits.com/img/a1399214932_10.jpg" alt="Pray Anything EP"></div></div></div>
+<div class="item"><div class="meta"><span class="y">2020</span><span class="v">Splendore, Ivreatronic (IT)</span></div><div class="t">OMG EP</div><div class="drawer"><div class="w w0">OMG, am I really feeling these feelings I’m feeling right now? is the first EP by SPLENDORE, via the Italian label and collective Ivreatronic. It is big data coming from a hijacked smartphone. It’s a cloud with a lifetime memory. If it is possible for the present to cause an outcome in the past, are those memories still real? English mixed with Italian and Spanish builds a new grammar for a nowhere country. Hyperpop, IDM, experimental are its own architectures. Does a reality exist in this new unknown place? And are we really feeling these feelings I’m feeling right now? Oh My God, I don’t know.</div><div class="w w1">‘Life is a summer love. It doesn’t last forever but we act like we don’t care’.</div><div class="cr">Produced by Mattia Barro Splendore.</div><div class="trk">1. Ci amavamo, what happened?
+2. There's nothing of you anymore
+3. Come online
+4. All my friends are getting engaged
+5. Summer Dreams Autumn Tears
+6. Pezzettino feat. Yyou</div><a class="lk" href="https://splendore.bandcamp.com/album/omg-am-i-really-feeling-these-feelings-i-m-feeling-right-now-ivr016" target="_blank" rel="noopener">LISTEN</a><div class="im grain"><img loading="lazy" src="https://f4.bcbits.com/img/a3808616329_10.jpg" alt="OMG EP"></div></div></div>
+<div class="item"><div class="meta"><span class="y">2016</span><span class="v">L&apos;orso, Garrincha Dischi (IT)</span></div><div class="t">Un luogo sicuro</div><div class="drawer"><div class="cr">Produced by Mattia Barro Splendore and Cosmo.</div><div class="trk">1. Apri gli occhi, siamo nello spazio (luogo n.1)
+2. Non penso mai
+3. Essere felici qua
+4. L'uomo più forte del mondo (scratch Dj Dust)
+5. Io credo in te, la tua magia è vera (luogo n.2)
+6. Un pomeriggio (con I Tropicalisti)
+7. Berlino (con Michael Liot)
+8. Sparire qui
+9. Chiudi gli occhi, siamo a casa (luogo n.3)</div><a class="lk" href="https://lorso.bandcamp.com/album/un-luogo-sicuro" target="_blank" rel="noopener">LISTEN</a><div class="im grain"><img loading="lazy" src="https://f4.bcbits.com/img/a2728186670_10.jpg" alt="Un luogo sicuro"></div></div></div>
+</section>
+<section class="page" id="page-residencies"><div class="hero" data-fit><span>Residencies<sup>4</sup></span></div><div class="hero-rule"></div>
+<div class="grid colhead"><span style="grid-column:1/3">Year</span><span style="grid-column:3/8">Residency</span><span style="grid-column:8/9;text-align:right">Place</span></div><div class="row"><span class="k">2026</span><span class="n">La Moissie, Belvès</span><span class="r">FR</span></div>
+<div class="row"><span class="k">2023</span><span class="n">Casa degli Artisti, Milan</span><span class="r">IT</span></div>
+<div class="row"><span class="k">2022</span><span class="n">Jägermusiclab, Milan</span><span class="r">IT</span></div>
+<div class="row"><span class="k">2021</span><span class="n">Osa Sound, Basilicata</span><span class="r">IT</span></div>
+</section>
+<section class="page" id="page-radio"><div class="hero" data-fit><span>Radio<sup>8</sup></span></div><div class="hero-rule"></div>
+<div class="grid colhead"><span style="grid-column:1/3"></span><span style="grid-column:3/8">Station</span><span style="grid-column:8/9;text-align:right">City</span></div><div class="row"><span class="k"></span><a class="n" href="https://foundation.fm/episode/mix-hour-worldwide-splendore/4319" target="_blank" rel="noopener">Foundation FM</a><span class="r">London, UK</span></div>
+<div class="row"><span class="k"></span><a class="n" href="https://www.youtube.com/live/MfTds_3dojQ?si=AXwt1aEQj5G3nI-i" target="_blank" rel="noopener">Fritto.fm</a><span class="r">Milan, IT</span></div>
+<div class="row"><span class="k"></span><a class="n" href="https://www.nts.live/find?q=splendore&type=all" target="_blank" rel="noopener">NTS Radio</a><span class="r">London, UK</span></div>
+<div class="row"><span class="k"></span><a class="n" href="https://soundcloud.com/alicevisentin/they-sang-to-teach-us-all" target="_blank" rel="noopener">Radio alHara</a><span class="r">PSE</span></div>
+<div class="row"><span class="k"></span><a class="n" href="https://www.radioraheem.it/shows/splendore/" target="_blank" rel="noopener">Radio Raheem</a><span class="r">Milan, IT</span></div>
+<div class="row"><span class="k"></span><a class="n" href="https://soundcloud.com/resradio/provided-by-splendore-260625" target="_blank" rel="noopener">Res Radio</a><span class="r">Vienna, AT</span></div>
+<div class="row"><span class="k"></span><a class="n" href="https://www.rinse.fm/episodes/radio-raheem-20-09-2025-1200" target="_blank" rel="noopener">Rinse FM</a><span class="r">France</span></div>
+<div class="row"><span class="k"></span><a class="n" href="https://youtu.be/zlrEV7YRDp0?si=vVcldp9g3V0UQHIR" target="_blank" rel="noopener">Room 303</a><span class="r">Tokyo, JP</span></div>
+</section>
+<section class="page" id="page-newsletter"><div class="hero" data-fit><span>Newsletter</span></div><div class="hero-rule"></div>
+<div class="grid colhead"><span style="grid-column:1/3">Substack</span><span style="grid-column:3/9">Title</span></div><div class="row"><span class="k">Music, sound, artistic practices.</span><a class="n" href="https://substack.com/@splendore" target="_blank" rel="noopener">Pòr Diau</a><span class="r">↗</span></div></section>
+<section class="page" id="page-writing"><div class="hero" data-fit><span>Writing<sup>9</sup></span></div><div class="hero-rule"></div>
+<div class="grid colhead"><span style="grid-column:1/3">Role</span><span style="grid-column:3/9">Publication</span></div><div class="row"><span class="k">Music Editor, since 2021</span><a class="n" href="https://www.rollingstone.it/autore/mattia-barro/" target="_blank" rel="noopener">Rolling Stone Italia</a><span class="r">↗</span></div>
+<div class="row"><span class="k"></span><a class="n" href="https://www.elledecor.com/it/author/444212/mattia-barro/" target="_blank" rel="noopener">Elle Decor Italia</a><span class="r">↗</span></div>
+<div class="row"><span class="k"></span><a class="n" href="https://muckrack.com/mattia-barro" target="_blank" rel="noopener">Esquire Italia</a><span class="r">↗</span></div>
+<div class="row"><span class="k"></span><a class="n" href="https://muckrack.com/mattia-barro" target="_blank" rel="noopener">IL — Il Sole 24 Ore</a><span class="r">↗</span></div>
+<div class="row"><span class="k"></span><a class="n" href="https://www.linkiesta.it/author/mattia-barro/" target="_blank" rel="noopener">Linkiesta</a><span class="r">↗</span></div>
+<div class="row"><span class="k"></span><a class="n" href="https://www.marieclaire.it/author/444212/mattia-barro/" target="_blank" rel="noopener">Marie Claire Italia</a><span class="r">↗</span></div>
+<div class="row"><span class="k"></span><a class="n" href="https://outpump.com/author/mattia-barro/" target="_blank" rel="noopener">Outpump</a><span class="r">↗</span></div>
+<div class="row"><span class="k"></span><a class="n" href="https://store.rivistastudio.com/prodotto/rivista-studio-n65/" target="_blank" rel="noopener">Rivista Studio</a><span class="r">↗</span></div>
+<div class="row"><span class="k"></span><span class="n">Robinson — La Repubblica</span><span class="r"></span></div>
+</section>
+<section class="page" id="page-brands"><div class="hero" data-fit><span>Brands<sup>11</sup></span></div><div class="hero-rule"></div>
+<div class="grid colhead"><span style="grid-column:1/3"></span><span style="grid-column:3/8">Brand</span><span style="grid-column:8/9;text-align:right">Link</span></div><div class="row"><span class="k"></span><a class="n" href="https://youtu.be/8sUmbDRuJbY?si=l3Kcw51HzvxjdYhE" target="_blank" rel="noopener">Ableton</a><span class="r">↗</span></div>
+<div class="row"><span class="k"></span><a class="n" href="https://www.instagram.com/p/C5qWYpDsgks/" target="_blank" rel="noopener">Adidas</a><span class="r">↗</span></div>
+<div class="row"><span class="k"></span><a class="n" href="https://www.instagram.com/p/CT7BK95s19O/" target="_blank" rel="noopener">C2C Festival × Gucci</a><span class="r">↗</span></div>
+<div class="row"><span class="k"></span><span class="n">Cheap Monday</span><span class="r"></span></div>
+<div class="row"><span class="k"></span><a class="n" href="https://chubbyfilms.com/work/intimissimi/" target="_blank" rel="noopener">Intimissimi</a><span class="r">↗</span></div>
+<div class="row"><span class="k"></span><a class="n" href="https://youtu.be/_sAg_FcF_o4?si=ZITRxEkFv3QhPzLP" target="_blank" rel="noopener">Leone Film Group</a><span class="r">↗</span></div>
+<div class="row"><span class="k"></span><span class="n">Levi's</span><span class="r"></span></div>
+<div class="row"><span class="k"></span><a class="n" href="https://it.ra.co/events/2422601" target="_blank" rel="noopener">Nike</a><span class="r">↗</span></div>
+<div class="row"><span class="k"></span><a class="n" href="https://us.savetheduck.com/pages/campaigns" target="_blank" rel="noopener">Save The Duck</a><span class="r">↗</span></div>
+<div class="row"><span class="k"></span><a class="n" href="https://www.instagram.com/p/CQdiStishJ7/" target="_blank" rel="noopener">Spotify Pride</a><span class="r">↗</span></div>
+<div class="row"><span class="k"></span><a class="n" href="https://www.behance.net/gallery/105992253/Timberland-FW2020-Digital-Design-Reel" target="_blank" rel="noopener">Timberland</a><span class="r">↗</span></div>
+</section>
+<section class="page" id="page-contact"><div class="hero" data-fit><span>Contact</span></div><div class="hero-rule"></div>
+<div class="grid colhead"><span style="grid-column:1/3">Channel</span><span style="grid-column:3/9">Address</span></div><div class="row"><span class="k">Email</span><a class="n" href="mailto:mattiabarrosplendore@gmail.com" target="_blank" rel="noopener">mattiabarrosplendore@gmail.com</a><span class="r">↗</span></div>
+<div class="row"><span class="k">Instagram</span><a class="n" href="https://instagram.com/ciaosplendore" target="_blank" rel="noopener">@ciaosplendore</a><span class="r">↗</span></div>
+<div class="row"><span class="k">Soundcloud</span><a class="n" href="https://soundcloud.com/ciaosplendore" target="_blank" rel="noopener">soundcloud.com/ciaosplendore</a><span class="r">↗</span></div>
+<div class="row"><span class="k">LinkedIn</span><a class="n" href="https://linkedin.com/in/mattiabarro" target="_blank" rel="noopener">linkedin.com/in/mattiabarro</a><span class="r">↗</span></div>
+<div class="intro" style="padding-top:16px"><div class="bio">Ph. Antonella Catalano</div><div class="ph grain"><img loading="lazy" src="ACAT-0190.jpg" alt="Mattia Barro Splendore"></div></div></section>
+<div class="vert">Sound &amp; journalism <b>●</b> Milan, IT</div>
+<footer><span>mattiabarrosplendore.com</span><span class="g">©2026</span></footer>
+<script>
+function fit(){document.querySelectorAll('.page.active [data-fit]').forEach(el=>{el.style.fontSize='100px';const w=el.clientWidth,s=el.firstElementChild.getBoundingClientRect().width;el.style.fontSize=(100*w/s*0.99)+'px'})}
+function show(p){if(!document.getElementById('page-'+p))p='art';document.querySelectorAll('.page').forEach(x=>x.classList.toggle('active',x.id==='page-'+p));document.querySelectorAll('nav a,.hrow a[data-p=contact]').forEach(a=>a.classList.toggle('active',a.dataset.p===p));fit();}
+document.querySelectorAll('[data-p]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();history.replaceState(null,'','#'+a.dataset.p);show(a.dataset.p);window.scrollTo(0,0)}));
+document.querySelectorAll('.item').forEach(it=>it.addEventListener('click',e=>{if(e.target.closest('a'))return;const o=it.classList.contains('open');it.parentElement.querySelectorAll('.item.open').forEach(x=>x.classList.remove('open'));if(!o){it.classList.add('open');}}));
+document.querySelectorAll('.page').forEach(pg=>{let prev='';pg.querySelectorAll('.item .y').forEach(y=>{const t=y.textContent.trim();if(t&&t===prev)y.textContent='';else if(t)prev=t;})});
+window.addEventListener('resize',fit);document.fonts&&document.fonts.ready.then(fit);
+show((location.hash||'#art').slice(1));
+</script>
+</body>
+</html>
